@@ -1,18 +1,16 @@
 # filex-lang-zh-cn
 
-## 这是什么
+一个适用于 [FileX](https://github.com/BRF-Tech/filex) 的插件，为 FileX 提供「简体中文」语言选项。
 
-一个符合 FileX **语言包 App** 规范的 `filex-app.json`，为 FileX 提供「简体中文」语言选项。
-
-翻译进度：35.5%（2492 / 7028）
+翻译进度：35.5%（2492 / 7028）（FileX 计算为 33%）。
 
 ## 覆盖范围
 
 | 模块 | 条数 | 内容 |
 | --- | --- | --- |
-| `conn` | 333 | 连接方式页：rclone/S3/SFTP/WebDAV 挂载步骤与技术说明 |
-| `server.error` | 267 | 接口报错信息（排障时才出现） |
-| `server.audit` | 233 | 审计日志动作名（`user.deleted` 这类） |
+| `conn` | 333 | 连接方式页：rclone / S3 / SFTP / WebDAV 挂载步骤与说明 |
+| `server.error` | 267 | 接口报错信息 |
+| `server.audit` | 233 | 审计日志动作名（如 `user.deleted`） |
 | `permissions` | 186 | 权限项的勾选列表与说明 |
 | `authProviders` | 185 | SSO / OIDC / LDAP 身份提供方配置表单 |
 | `loginSecurity` | 150 | 登录限速、锁定阈值、IP 封禁 |
@@ -51,10 +49,12 @@
 | `server.plugin_request` | 34 | 插件请求服务端 |
 | `queue` | 34 | 后台队列 |
 
-其余 103 个模块（约830条）为 `usage` `updates` `storageWatch` `tour` `tenancy` `branding` `demo` `archivesAdmin` `theme` 等零散项。
+其余 103 个模块（约830条）为 `usage` `updates` `storageWatch` `tour` `tenancy` `branding` `demo` `archivesAdmin` `theme` 等项。
 
 ## 使用（filex v0.61.3）
 
 1. Admin Panel → Settings → Plugins → Apps
-2. 点击 Install an app，选择GitHub repository. Repository填写 `daniuge233/filex-lang-zh-cn`. 按照提示继续。
-3. **设置 → 语言** 里出现「简体中文」。
+2. 点击 Install an app，选择 GitHub repository. Repository 填写 `daniuge233/filex-lang-zh-cn`. 按照提示继续。
+3. **设置 → 语言** 里出现「简体中文」。  
+
+Copyright (C) daniuge233. Licensed Under [MIT License](https://github.com/daniuge233/filex-lang-zh-cn/blob/master/LICENSE).
