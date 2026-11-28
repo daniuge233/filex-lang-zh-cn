@@ -512,7 +512,7 @@
       "appPlugins.wizard.signature": "签名",
       "appPlugins.wizard.signatureHint": "可选：针对模块 SHA-256 的 ed25519 签名，十六进制或 base64。",
       "appPlugins.wizard.signatureRequired": "本实例只接受已签名的应用：请粘贴针对模块 SHA-256 的 ed25519 签名（用运维者信任的密钥生成），格式为十六进制或 base64。",
-      "appPlugins.wizard.source.file": "上传的文件",
+      "appPlugins.wizard.source.file": "上传文件",
       "appPlugins.wizard.source.github": "GitHub 仓库",
       "appPlugins.wizard.source.url": "URL",
       "appPlugins.wizard.steps.done": "安装",
